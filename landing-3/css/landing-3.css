@@ -1,0 +1,11 @@
+
+.top-content h1{
+    float: left;
+    width: 60%;
+    padding: 50px;
+}
+.top-content .info{
+    float: right;
+    width: 40%;
+    padding: 50px;
+}

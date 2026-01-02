@@ -1,0 +1,11 @@
+.feature{
+    display: inline-block;
+}
+.features{
+    display: inline-block;
+    border: 1px solid #333;
+    padding: 15px;
+}
+.content, .image-box{
+    display: inline-block;
+}
